@@ -1,0 +1,70 @@
+# ===========================
+# Anonymous Repository Setup
+# ===========================
+
+# Paper manuscript - submitted separately
+paper/
+
+# Copyrighted materials - DO NOT COMMIT
+oconnor_complete_stories.pdf
+*.pdf
+
+# LaTeX build artifacts
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.run.xml
+*.synctex.gz
+*.toc
+*.lof
+*.lot
+
+# Submission archives
+*.zip
+
+# Windows artifacts
+nul
+Thumbs.db
+desktop.ini
+
+# macOS artifacts
+.DS_Store
+._*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+*.egg
+
+# Virtual environments
+venv/
+env/
+.venv/
+.env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Results (regenerable)
+# Uncomment if you want to exclude generated results:
+# results/
+
+# Guideline PDF (may contain identifying info)
+DHQ_Guideline_OConnor_Grace_Turning_Point.pdf

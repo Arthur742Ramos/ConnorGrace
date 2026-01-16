@@ -1,0 +1,354 @@
+{
+  "per_story": [
+    {
+      "story_id": "goodman",
+      "title": "A Good Man Is Hard to Find",
+      "n_paragraphs": 123,
+      "gold_start": 118,
+      "gold_end": 118,
+      "gold_position": 0.959349593495935,
+      "methods": {
+        "end": {
+          "prediction": 123,
+          "hit@1": false,
+          "hit@3": false,
+          "hit@5": false,
+          "distance": 5
+        },
+        "change": {
+          "prediction": 68,
+          "hit@1": false,
+          "hit@3": false,
+          "hit@5": false,
+          "distance": 50
+        },
+        "smooth": {
+          "prediction": 67,
+          "hit@1": false,
+          "hit@3": false,
+          "hit@5": false,
+          "distance": 51
+        },
+        "combined": {
+          "prediction": 118,
+          "hit@1": true,
+          "hit@3": true,
+          "hit@5": true,
+          "distance": 0
+        },
+        "peak": {
+          "prediction": 119,
+          "hit@1": false,
+          "hit@3": true,
+          "hit@5": true,
+          "distance": 1
+        },
+        "window": {
+          "prediction": 118,
+          "hit@1": true,
+          "hit@3": true,
+          "hit@5": true,
+          "distance": 0
+        }
+      }
+    },
+    {
+      "story_id": "revelation",
+      "title": "Revelation",
+      "n_paragraphs": 154,
+      "gold_start": 148,
+      "gold_end": 150,
+      "gold_position": 0.961038961038961,
+      "methods": {
+        "end": {
+          "prediction": 154,
+          "hit@1": false,
+          "hit@3": false,
+          "hit@5": true,
+          "distance": 4
+        },
+        "change": {
+          "prediction": 42,
+          "hit@1": false,
+          "hit@3": false,
+          "hit@5": false,
+          "distance": 106
+        },
+        "smooth": {
+          "prediction": 31,
+          "hit@1": false,
+          "hit@3": false,
+          "hit@5": false,
+          "distance": 117
+        },
+        "combined": {
+          "prediction": 150,
+          "hit@1": true,
+          "hit@3": true,
+          "hit@5": true,
+          "distance": 0
+        },
+        "peak": {
+          "prediction": 150,
+          "hit@1": true,
+          "hit@3": true,
+          "hit@5": true,
+          "distance": 0
+        },
+        "window": {
+          "prediction": 151,
+          "hit@1": false,
+          "hit@3": true,
+          "hit@5": true,
+          "distance": 1
+        }
+      }
+    },
+    {
+      "story_id": "goodcountry",
+      "title": "Good Country People",
+      "n_paragraphs": 130,
+      "gold_start": 126,
+      "gold_end": 126,
+      "gold_position": 0.9692307692307692,
+      "methods": {
+        "end": {
+          "prediction": 130,
+          "hit@1": false,
+          "hit@3": false,
+          "hit@5": true,
+          "distance": 4
+        },
+        "change": {
+          "prediction": 125,
+          "hit@1": false,
+          "hit@3": false,
+          "hit@5": false,
+          "distance": 1
+        },
+        "smooth": {
+          "prediction": 120,
+          "hit@1": false,
+          "hit@3": false,
+          "hit@5": false,
+          "distance": 6
+        },
+        "combined": {
+          "prediction": 130,
+          "hit@1": false,
+          "hit@3": false,
+          "hit@5": false,
+          "distance": 4
+        },
+        "peak": {
+          "prediction": 130,
+          "hit@1": false,
+          "hit@3": false,
+          "hit@5": false,
+          "distance": 4
+        },
+        "window": {
+          "prediction": 130,
+          "hit@1": false,
+          "hit@3": false,
+          "hit@5": false,
+          "distance": 4
+        }
+      }
+    },
+    {
+      "story_id": "greenleaf",
+      "title": "Greenleaf",
+      "n_paragraphs": 151,
+      "gold_start": 149,
+      "gold_end": 150,
+      "gold_position": 0.9867549668874173,
+      "methods": {
+        "end": {
+          "prediction": 151,
+          "hit@1": false,
+          "hit@3": true,
+          "hit@5": true,
+          "distance": 1
+        },
+        "change": {
+          "prediction": 123,
+          "hit@1": false,
+          "hit@3": false,
+          "hit@5": false,
+          "distance": 26
+        },
+        "smooth": {
+          "prediction": 138,
+          "hit@1": false,
+          "hit@3": false,
+          "hit@5": false,
+          "distance": 11
+        },
+        "combined": {
+          "prediction": 139,
+          "hit@1": false,
+          "hit@3": true,
+          "hit@5": true,
+          "distance": 10
+        },
+        "peak": {
+          "prediction": 150,
+          "hit@1": true,
+          "hit@3": true,
+          "hit@5": true,
+          "distance": 0
+        },
+        "window": {
+          "prediction": 151,
+          "hit@1": false,
+          "hit@3": true,
+          "hit@5": true,
+          "distance": 1
+        }
+      }
+    },
+    {
+      "story_id": "enduringchill",
+      "title": "The Enduring Chill",
+      "n_paragraphs": 171,
+      "gold_start": 171,
+      "gold_end": 171,
+      "gold_position": 1.0,
+      "methods": {
+        "end": {
+          "prediction": 171,
+          "hit@1": true,
+          "hit@3": true,
+          "hit@5": true,
+          "distance": 0
+        },
+        "change": {
+          "prediction": 62,
+          "hit@1": false,
+          "hit@3": false,
+          "hit@5": false,
+          "distance": 109
+        },
+        "smooth": {
+          "prediction": 31,
+          "hit@1": false,
+          "hit@3": false,
+          "hit@5": false,
+          "distance": 140
+        },
+        "combined": {
+          "prediction": 158,
+          "hit@1": false,
+          "hit@3": false,
+          "hit@5": false,
+          "distance": 13
+        },
+        "peak": {
+          "prediction": 158,
+          "hit@1": false,
+          "hit@3": false,
+          "hit@5": true,
+          "distance": 13
+        },
+        "window": {
+          "prediction": 171,
+          "hit@1": true,
+          "hit@3": true,
+          "hit@5": true,
+          "distance": 0
+        }
+      }
+    },
+    {
+      "story_id": "everythingrises",
+      "title": "Everything That Rises Must Converge",
+      "n_paragraphs": 96,
+      "gold_start": 95,
+      "gold_end": 96,
+      "gold_position": 0.9895833333333334,
+      "methods": {
+        "end": {
+          "prediction": 96,
+          "hit@1": true,
+          "hit@3": true,
+          "hit@5": true,
+          "distance": 0
+        },
+        "change": {
+          "prediction": 84,
+          "hit@1": false,
+          "hit@3": false,
+          "hit@5": false,
+          "distance": 11
+        },
+        "smooth": {
+          "prediction": 84,
+          "hit@1": false,
+          "hit@3": false,
+          "hit@5": false,
+          "distance": 11
+        },
+        "combined": {
+          "prediction": 96,
+          "hit@1": true,
+          "hit@3": true,
+          "hit@5": true,
+          "distance": 0
+        },
+        "peak": {
+          "prediction": 96,
+          "hit@1": true,
+          "hit@3": true,
+          "hit@5": true,
+          "distance": 0
+        },
+        "window": {
+          "prediction": 96,
+          "hit@1": true,
+          "hit@3": true,
+          "hit@5": true,
+          "distance": 0
+        }
+      }
+    }
+  ],
+  "aggregate": {
+    "end": {
+      "hit@1": 0.3333333333333333,
+      "hit@3": 0.5,
+      "hit@5": 0.8333333333333334,
+      "avg_distance": 2.3333333333333335
+    },
+    "change": {
+      "hit@1": 0.0,
+      "hit@3": 0.0,
+      "hit@5": 0.0,
+      "avg_distance": 50.5
+    },
+    "smooth": {
+      "hit@1": 0.0,
+      "hit@3": 0.0,
+      "hit@5": 0.0,
+      "avg_distance": 56.0
+    },
+    "combined": {
+      "hit@1": 0.5,
+      "hit@3": 0.6666666666666666,
+      "hit@5": 0.6666666666666666,
+      "avg_distance": 4.5
+    },
+    "peak": {
+      "hit@1": 0.5,
+      "hit@3": 0.6666666666666666,
+      "hit@5": 0.8333333333333334,
+      "avg_distance": 3.0
+    },
+    "window": {
+      "hit@1": 0.5,
+      "hit@3": 0.8333333333333334,
+      "hit@5": 0.8333333333333334,
+      "avg_distance": 1.0
+    }
+  }
+}

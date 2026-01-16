@@ -1,0 +1,12 @@
+# Grace as a Formal Turning Point
+# Python dependencies for reproducibility
+
+# Core dependencies
+PyMuPDF>=1.21.0  # pip install pymupdf - PDF text extraction
+
+# Optional: for visualization
+matplotlib>=3.5.0
+numpy>=1.21.0
+
+# Standard library modules used (no installation required):
+# json, csv, re, math, pathlib, collections
