@@ -1,12 +1,12 @@
 # Grace as a Formal Turning Point
 
-**Reproducibility Package for Anonymous Review**
+**Reproducibility package for _Grace as a Formal Turning Point: Computational Detection in Flannery O'Connor's Short Fiction_ by Arthur F. Ramos.**
 
 Code and data for computational detection of "moments of grace" as narratological turning points in Flannery O'Connor's short fiction.
 
 ---
 
-## For Reviewers
+## Overview
 
 This repository contains the complete code and annotation data to reproduce all experiments reported in the paper. The key results can be reproduced in under 5 minutes.
 
@@ -60,16 +60,19 @@ python src/improved_model_v3.py
 
 ## Obtaining the Source Texts
 
-Due to copyright, the primary texts are not included. To run the full pipeline:
+Because O'Connor's fiction remains under copyright, the primary texts are **not** included in
+this repository and no third-party download links are provided. Researchers must obtain their
+own lawful copy of *The Complete Stories* (Farrar, Straus and Giroux, 1971) and consult the
+legal regime that governs their use. In the United States, 37 C.F.R. § 201.40 lists exemptions
+that may be relevant to some research uses of literary works; in the European Union,
+Directive (EU) 2019/790 establishes a text-and-data-mining exception for scientific research by
+research organisations and cultural heritage institutions with lawful access.
 
-1. Download *The Complete Stories* by Flannery O'Connor from Internet Archive:
-   ```
-   https://archive.org/details/TheCompleteStoriesFlanneryOConnor
-   ```
+To run the full extraction pipeline once you have lawful access:
 
-2. Place the PDF in the repository root as `oconnor_complete_stories.pdf`
+1. Place your copy in the repository root as `oconnor_complete_stories.pdf`.
 
-3. Run paragraph extraction:
+2. Run paragraph extraction:
    ```bash
    python src/extract_paragraphs.py
    ```
@@ -142,7 +145,7 @@ pip install -r requirements.txt
 | Everything That Rises Must Converge | 96 | 95-96 | 99.0% | Accepted |
 | The River | 123 | 121-123 | 98.4% | Accepted |
 | The Displaced Person | 250 | 248-249 | 99.2% | Ambiguous |
-| The Artificial Nigger | 130 | 128-129 | 98.5% | Accepted |
+| The Artificial [N-word] | 130 | 128-129 | 98.5% | Accepted |
 | A View of the Woods | 135 | 134-135 | 99.3% | Refused |
 | The Lame Shall Enter First | 305 | 304-305 | 99.7% | Accepted |
 | Parker's Back | 132 | 130-132 | 98.5% | Refused |

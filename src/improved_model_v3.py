@@ -100,7 +100,7 @@ RECOGNITION_PHRASES = [
     r"could not move",
     r"tractor.*over",
     r"she watched",
-    # New stories - The Artificial Nigger
+    # New stories - The Artificial [N-word]
     r"action of mercy",
     r"felt the action",
     r"dissolved their differences",
@@ -177,7 +177,7 @@ STORIES = {
         'gold_start': 248, 'gold_end': 249
     },
     'artificialnigger': {
-        'title': 'The Artificial Nigger',
+        'title': 'The Artificial [N-word]',
         'start': 259, 'end': 279,
         'stops': ['GOOD COUNTRY PEOPLE'],
         'gold_start': 128, 'gold_end': 129

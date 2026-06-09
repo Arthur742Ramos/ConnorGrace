@@ -18,7 +18,7 @@ Usage:
     python predict_turning_point.py --features features.csv --annotations annotations.csv
     python predict_turning_point.py --features features.csv --annotations annotations.csv --output results.csv
 
-Author: [Author Name]
+Author: Arthur F. Ramos
 License: MIT
 """
 

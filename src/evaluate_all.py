@@ -357,8 +357,10 @@ def main():
     # Check for PDF
     pdf_path = Path('oconnor_complete_stories.pdf')
     if not pdf_path.exists():
-        print("ERROR: PDF not found. Please download from Internet Archive:")
-        print("  https://archive.org/details/TheCompleteStoriesFlanneryOConnor")
+        print("ERROR: oconnor_complete_stories.pdf not found.")
+        print("  O'Connor's fiction is under copyright; obtain a lawful copy of")
+        print("  'The Complete Stories' and place it in the repository root as")
+        print("  'oconnor_complete_stories.pdf'.")
         return
 
     doc = fitz.open(str(pdf_path))

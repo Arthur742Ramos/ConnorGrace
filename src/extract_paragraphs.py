@@ -11,7 +11,7 @@ Usage:
     python extract_paragraphs.py --input story.txt --output paragraphs.json
     python extract_paragraphs.py --input_dir stories/ --output_dir output/
 
-Author: [Author Name]
+Author: Arthur F. Ramos
 License: MIT
 """
 

@@ -123,7 +123,7 @@ STORIES = {
         'gold_start': 248, 'gold_end': 249
     },
     'artificialnigger': {
-        'title': 'The Artificial Nigger',
+        'title': 'The Artificial [N-word]',
         'start': 259, 'end': 279,
         'stops': ['GOOD COUNTRY PEOPLE'],
         'gold_start': 128, 'gold_end': 129
