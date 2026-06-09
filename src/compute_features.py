@@ -15,7 +15,7 @@ Usage:
     python compute_features.py --input paragraphs.json --output features.csv
     python compute_features.py --input_dir output/ --output features.csv
 
-Author: [Author Name]
+Author: Arthur F. Ramos
 License: MIT
 """
 

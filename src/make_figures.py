@@ -13,7 +13,7 @@ Usage:
     python make_figures.py --features features.csv --annotations annotations.csv --output_dir figures/
     python make_figures.py --features features.csv --annotations annotations.csv --story goodman
 
-Author: [Author Name]
+Author: Arthur F. Ramos
 License: MIT
 """
 
